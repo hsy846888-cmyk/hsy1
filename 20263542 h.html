@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <title>캠퍼스톡 - 통합 페이지</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div id="header">
+    <h1 onclick="showSection('home')">캠퍼스톡</h1>
+    <input type="text" placeholder="검색">
+    <button onclick="alert('검색기능 준비중 ㅠ')">검색</button>
+  </div>
+
+  <div id="nav">
+    <a href="#" onclick="showSection('home'); return false;">홈</a>
+    <a href="#" onclick="showSection('board'); return false;">게시판</a>
+    <a href="#" onclick="showSection('join'); return false;">회원가입</a>
+    <a href="#" onclick="showSection('login'); return false;">로그인</a>
+  </div>
+
+  <div id="home_section" class="content-section" style="display:block;">
+    <div id="wrap">
+      <div id="main">
+        <h2>공지사항</h2>
+        <p><a href="#">[필독] 캠퍼스톡 이용 가이드</a></p>
+        <p><a href="#">2025학년도 2학기 수강신청 안내</a></p>
+        <h2>인기글</h2>
+        <p><a href="#">학교 앞 가성비 맛집 리스트 10선</a></p>
+      </div>
+      <div id="sidebar">
+        <div class="sbox">
+          <b>내 정보</b>
+          <p>로그인 후 이용해주세요.</p>
+          <button onclick="showSection('login')">로그인</button>
+        </div>
+        <div id="ad">
+          동아리 모집 광고 배너
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="board_section" class="content-section" style="display:none;">
+    <div class="boardbox">
+      <h2>자유게시판</h2>
+      <table border="1" cellpadding="6" width="100%">
+        <tr bgcolor="#2255aa">
+          <td width="40">
+            <font color="white">번호</font>
+          </td>
+          <td>
+            <font color="white">제목</font>
+          </td>
+          <td width="70">
+            <font color="white">이름</font>
+          </td>
+          <td width="90">
+            <font color="white">날짜</font>
+          </td>
+          <td width="50">
+            <font color="white">조회</font>
+          </td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td><a href="#" onclick="showPost(); return false;">기말공부 어떻게해요ㅠㅠ</a></td>
+          <td>홍길동</td>
+          <td>2025-04-28</td>
+          <td>245</td>
+        </tr>
+        <tr bgcolor="#f9f9f9">
+          <td>4</td>
+          <td><a href="#" onclick="showPost(); return false;">학교앞 맛집추천해줘요</a></td>
+          <td>김철수</td>
+          <td>2025-04-27</td>
+          <td>189</td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td><a href="#" onclick="showPost(); return false;">장학금 신청방법 정리했어요</a></td>
+          <td>이영희</td>
+          <td>2025-04-26</td>
+          <td>412</td>
+        </tr>
+      </table>
+      <br>
+      <button onclick="alert('로그인 후 글쓰기 가능합니다')">글쓰기</button>
+
+      <div id="postview"
+        style="display:none; margin-top:20px; border:1px solid #ccc; padding:15px; background:#fafafa;">
+        <b>기말공부 어떻게해요ㅠㅠ</b><br><br>
+        작성자 : 홍길동 &nbsp;|&nbsp; 2025-04-28<br>
+        <hr>
+        <p>저 1학년인데 기말고사가 너무 막막해요 다들 어떻게 공부하세요??ㅠㅠ</p>
+        <br>
+        <button onclick="document.getElementById('postview').style.display='none'">닫기</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="login_section" class="content-section" style="display:none;">
+    <div class="formbox">
+      <h2>로그인</h2>
+      <table>
+        <tr>
+          <td>아이디</td>
+          <td><input type="text" placeholder="아이디를 입력하세요"></td>
+        </tr>
+        <tr>
+          <td>비밀번호</td>
+          <td><input type="password" placeholder="비밀번호를 입력하세요"></td>
+        </tr>
+      </table>
+      <div style="text-align:center; margin-top:15px;">
+        <button onclick="alert('로그인 되었습니다.'); showSection('home');">로그인</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="join_section" class="content-section" style="display:none;">
+    <div class="formbox">
+      <h2>회원가입</h2>
+      <table>
+        <tr>
+          <td>이름</td>
+          <td><input type="text" placeholder="실명 입력"></td>
+        </tr>
+        <tr>
+          <td>학번</td>
+          <td><input type="text" placeholder="예: 20261234"></td>
+        </tr>
+        <tr>
+          <td>아이디</td>
+          <td><input type="text" placeholder="사용할 아이디"></td>
+        </tr>
+        <tr>
+          <td>비밀번호</td>
+          <td><input type="password" placeholder="비밀번호"></td>
+        </tr>
+      </table>
+      <div style="text-align:center; margin-top:15px;">
+        <button onclick="alert('가입을 환영합니다!'); showSection('home');">가입하기</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="footer">
+    Copyright 2025 캠퍼스톡 | <a href="#">개인정보처리방침</a>
+  </div>
+
+  <script>
+    // 클릭한 메뉴에 따라 해당하는 섹션만 보이게 하고 나머지는 숨기는 함수
+    function showSection(sectionId) {
+      // 모든 content-section 클래스를 가진 요소들을 숨김 처리
+      var sections = document.getElementsByClassName('content-section');
+      for (var i = 0; i < sections.length; i++) {
+        sections[i].style.display = 'none';
+      }
+      // 전달받은 sectionId와 일치하는 요소만 화면에 표시
+      document.getElementById(sectionId + '_section').style.display = 'block';
+      // 게시물 뷰어가 열려있다면 초기화
+      document.getElementById('postview').style.display = 'none';
+    }
+
+    // 게시판의 글 제목 클릭 시 상세 내용을 보여주는 함수
+    function showPost() {
+      document.getElementById('postview').style.display = 'block';
+    }
+  </script>
+
+</body>
+
+</html>

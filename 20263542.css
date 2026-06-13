@@ -1,0 +1,255 @@
+/* 기본 설정 */
+body {
+    margin: 0;
+    padding: 0;
+    font-size: 14px;
+    background-color: #f0f0f0;
+    font-family: 굴림, sans-serif;
+}
+
+/* 헤더 영역 스타일 */
+#header {
+    background-color: #2255aa;
+    color: white;
+    padding: 15px 20px;
+}
+
+#header h1 {
+    display: inline;
+    font-size: 26px;
+    margin-right: 20px;
+    cursor: pointer;
+}
+
+#header h1:hover {
+    color: #ffdd00;
+}
+
+#header p {
+    display: inline;
+    font-size: 12px;
+    color: #aaccff;
+    margin-right: 20px;
+}
+
+#header input {
+    padding: 5px;
+    width: 180px;
+}
+
+#header button {
+    padding: 5px 12px;
+    background: #ff9900;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#header button:hover {
+    background: #cc7700;
+}
+
+/* 네비게이션바(메뉴) 스타일 */
+#nav {
+    background-color: #113377;
+    padding: 0 15px;
+}
+
+#nav a {
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    padding: 11px 16px;
+    font-size: 14px;
+}
+
+#nav a:hover {
+    background-color: #2255aa;
+    color: #ffdd00;
+}
+
+/* 본문 레이아웃(Home) - 플로팅 속성 사용 */
+#wrap {
+    width: 860px;
+    margin: 15px auto;
+    overflow: hidden;
+}
+
+/* 메인 콘텐츠 영역 (왼쪽) */
+#main {
+    float: left;
+    width: 600px;
+    background: white;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    box-sizing: border-box;
+}
+
+#main h2 {
+    color: #2255aa;
+    border-bottom: 2px solid #2255aa;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+    margin-top: 20px;
+}
+
+#main h2:first-child {
+    margin-top: 0;
+}
+
+#main a {
+    color: #333;
+    text-decoration: none;
+}
+
+#main a:hover {
+    color: #2255aa;
+    text-decoration: underline;
+}
+
+/* 테이블 및 셀 폰트 설정 */
+td,
+th {
+    font-size: 13px;
+}
+
+/* 사이드바 영역 (오른쪽) */
+#sidebar {
+    float: right;
+    width: 240px;
+    box-sizing: border-box;
+}
+
+.sbox {
+    background: white;
+    border: 1px solid #ccc;
+    padding: 13px;
+    margin-bottom: 12px;
+}
+
+.sbox b {
+    color: #2255aa;
+    border-bottom: 1px solid #ddd;
+    display: block;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+}
+
+.sbox a {
+    color: #555;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.sbox a:hover {
+    text-decoration: underline;
+}
+
+.sbox button {
+    padding: 5px 10px;
+    background: #2255aa;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-right: 5px;
+}
+
+/* 광고 배너 스타일 */
+#ad {
+    background: #e8e8e8;
+    height: 85px;
+    text-align: center;
+    padding-top: 25px;
+    color: #aaa;
+    font-size: 13px;
+    border: 1px dashed #bbb;
+    box-sizing: border-box;
+}
+
+/* 회원가입 및 로그인 폼 스타일 */
+.formbox {
+    width: 380px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border: 1px solid #ccc;
+}
+
+.formbox h2 {
+    color: #2255aa;
+    border-bottom: 2px solid #2255aa;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.formbox table {
+    width: 100%;
+}
+
+.formbox td {
+    padding: 7px 5px;
+}
+
+.formbox input[type=text],
+.formbox input[type=password],
+.formbox input[type=email] {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.formbox input[type=text]:focus,
+.formbox input[type=password]:focus {
+    border: 1px solid #2255aa;
+    outline: none;
+}
+
+.formbox button {
+    padding: 8px 20px;
+    background: #2255aa;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.formbox button:hover {
+    background: #113377;
+}
+
+.err {
+    color: red;
+    font-size: 12px;
+}
+
+/* 게시판 영역 스타일 */
+.boardbox {
+    width: 800px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.boardbox h2 {
+    color: #2255aa;
+    border-bottom: 2px solid #2255aa;
+    padding-bottom: 6px;
+    margin-bottom: 15px;
+}
+
+/* 푸터 영역 스타일 */
+#footer {
+    background: #113377;
+    color: #aaa;
+    text-align: center;
+    padding: 12px;
+    clear: both;
+    font-size: 12px;
+    margin-top: 15px;
+}
+
+#footer a {
+    color: #aaa;
+}
